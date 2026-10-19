@@ -125,6 +125,10 @@ parse_git_branch() {
 #################
 
 # General aliases
+# GNU ls needs --color=auto; BSD ls (macOS) reads CLICOLOR instead
+if ls --color=auto -d . >/dev/null 2>&1; then
+  alias ls='ls --color=auto'
+fi
 alias l='ls -lah'
 alias clear="clear -x"
 alias x="exit"

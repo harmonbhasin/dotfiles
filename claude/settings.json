@@ -66,7 +66,7 @@
     "deny": [],
     "defaultMode": "auto"
   },
-  "model": "claude-opus-4-8",
+  "model": "fable",
   "enableAllProjectMcpServers": true,
   "hooks": {
     "PreToolUse": [

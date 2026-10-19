@@ -140,6 +140,10 @@ alias gpom="git push origin main"
 alias gd="git diff"
 alias gds="git diff --staged"
 
+# GNU ls needs --color=auto; BSD ls (macOS) reads CLICOLOR instead
+if ls --color=auto -d . >/dev/null 2>&1; then
+  alias ls='ls --color=auto'
+fi
 alias l="ls -lah"
 alias x="exit"
 
